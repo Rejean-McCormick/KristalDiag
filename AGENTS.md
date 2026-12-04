@@ -13,3 +13,8 @@ Ce fichier est une **proposition de navigation** issue du snapshot du 20 novembr
 - Ne pas agir sur Git, données privées, déploiements, permissions ou preuves de maturité sans validation explicite.
 - Exécuter seulement les tests du propriétaire après vérification de leurs préconditions; conserver les résultats et refus.
 - Ne pas imposer Kristal Framework v11 pour lire ou documenter un dépôt historique.
+
+
+<!-- c3-foundations-final-20261204 -->
+## C3 foundation handoff
+Read `docs/ai/C3_FOUNDATIONS_HANDOFF.md` before cross-component changes. The canonical ecosystem constitution is in Kristal Framework `docs/ai/KRISTAL_ECOSYSTEM_AI_INSTRUCTIONS.md`. Owner adoption and native version-specific contracts remain authoritative. Conversation numbers are not historical software trust-gate names.
