@@ -44,3 +44,9 @@
 ## Procédure opérationnelle proposée (lot 04)
 
 - [`OPERATIONS.md`](OPERATIONS.md) — parcours concret et points de contrôle à vérifier avant tout effet.
+
+<!-- operations-documentary-03-20261211:begin -->
+## Organisation-operations — candidate review route (2026-12-11)
+
+Read [CONFORMANCE.md](../CONFORMANCE.md). Keep the native conformance and application recovery verdicts separate; no new diagnostic profile is registered. This is a documentary design, not an adopted contract or new qualified capability.
+<!-- operations-documentary-03-20261211:end -->

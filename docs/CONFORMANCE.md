@@ -44,3 +44,13 @@ Examiner profile for the normative Kristal-Framework repository itself. It check
 ## Qualification boundary
 
 A PASS means observed evidence satisfies the selected checks. It does not grant epistemic authority, publication authority, activation authority, deployment authorization or factual truth.
+
+<!-- operations-documentary-03-20261211:begin -->
+## Organisation-operations — candidate qualification scope (2026-12-11)
+
+This is a review checklist, not an available profile or an executed campaign. Retain existing profile semantics, pinned contract sets, independent examiner authority and required-check handling. A candidate Arketype profile is not a KristalDiag profile identifier. Require the exact supported native contract/version before testing; unsupported or missing evidence stays explicitly blocked/not applicable according to the selected profile, never PASS by analogy.
+
+Candidate independent artifact checks: exact identities and commitments; declared provenance, owner scope and coverage; preserved typed relations/order; protected metadata and absent unauthorized content; pinned references with separate availability evidence; applicable byte integrity and lossless reconstruction for any adopted native recovery representation. Use synthetic copies for corruption, wrong digest/version, missing dependency, wrong tenant/release, unauthorized reference, unsafe path and interruption fixtures. Do not fetch private blobs or execute commands from the target. Preserve bounded/redacted evidence and existing no-mutation policy. A semantic projection that omits private state must disclose the limitation, not claim full recovery.
+
+Business recovery evidence belongs to Orgo or Konnaxion/Worlds/Capsule Manager and their owner diagnostics: consistent checkpoint, isolated restore, logical data and attachments, isolation, replay safety, RPO/RTO and explicit activation controls. A local archive verification and Kristal conformance are separate evidence categories. Before adding a new diagnostic profile, obtain adopted schemas and required owner fixture/evidence contracts; missing required restore evidence cannot become a global recovery PASS. No new test, profile, release or proof is registered by this document.
+<!-- operations-documentary-03-20261211:end -->
